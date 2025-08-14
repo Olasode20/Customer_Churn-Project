@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Don't ignore this file
+!Customer_churn.ipynb
+
+# Don't ignore this file itself
+!.gitignore
